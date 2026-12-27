@@ -1,3 +1,42 @@
+## Feature Status
+
+| Feature | Status |
+|---|---|
+| Order creation and retrieval | Implemented and tested |
+| Rider registration | Implemented and tested |
+| Rider location updates | Implemented and tested |
+| Nearest available rider assignment | Implemented and tested |
+| Background dispatch worker | Implemented and tested locally |
+| Order status validation | Implemented and tested |
+| Delivery completion and rider capacity release | Implemented and tested |
+| Customer tracking and ETA | Implemented and tested locally |
+| Cloud deployment | Pending |
+| Automated test suite | Pending |
+
+## Test Login Details
+
+Authentication and login functionality are not implemented. No test login credentials are required.
+
+## AI Usage Log
+
+AI tools were used as development assistants during this project.
+
+- Helped understand FastAPI, Python, SQLAlchemy and PostgreSQL concepts.
+- Assisted with debugging and API implementation.
+- Helped review order status validation and rider assignment logic.
+- Assisted with writing project documentation.
+- All generated code was reviewed, run and tested by the developer.
+
+## Limitations
+
+- The dispatch queue currently uses an in-memory asyncio queue.
+- ETA uses an estimated average travel speed.
+- The project is currently a local backend prototype and has not yet been deployed to a cloud server.
+
+
+
+
+
 \# Tomato Live – Food Delivery Dispatch and Live Tracking Backend
 
 
@@ -96,7 +135,7 @@ The system assigns the nearest available rider when an order is ready and manage
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/Sandhya8113/tomato-live-backend.git
 
 cd tomato-live
 
